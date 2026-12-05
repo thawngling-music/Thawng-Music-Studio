@@ -1083,7 +1083,7 @@
       </div>
 
       <!-- Booking — a tiny, quiet link in the room's bottom-right corner -->
-      <a class="book-sign" id="bookSign" href="https://thawngling-music.github.io/thawnglingmusic/" target="_blank" rel="noopener" aria-label="Booking အတွက် ဆက်သွယ်ရန် — Thawng Ling portfolio site သို့">
+      <a class="book-sign" id="bookSign" href="https://t.me/SAMUELTHAWNG" target="_blank" rel="noopener" aria-label="Booking အတွက် ဆက်သွယ်ရန် — Telegram (@SAMUELTHAWNG) သို့">
         <b>BOOKING</b>
         <span>ဆက်သွယ်ရန်</span>
       </a>
@@ -1604,8 +1604,17 @@
   /* PHONE ZOOM — on phone widths the wide 1920×1280 scene letterboxes
      small into the portrait screen, so the cover-fit scale is
      multiplied by this factor (a centre crop): the desk / monitor /
-     cassette area reads bigger. Desktop always uses a factor of 1. */
+     cassette area reads bigger. Desktop always uses a factor of 1.
+     PHONE_FIT — the two painted studio speakers span x .149–.826 of
+     the artwork (centre .4875). On phone the scale is pulled back
+     from the 1.35 cap until the visible window is .70 of the artwork
+     wide, centred on that speaker span, so BOTH speakers sit fully
+     inside the frame with a sliver of wall to spare on each side.
+     On tall narrow viewports that scale can dip a touch under strict
+     cover; the scene then centres vertically (a hair of the room's
+     own black shows top/bottom) rather than cropping a speaker. */
   var PHONE_ZOOM = 1.35;
+  var PHONE_FIT_W = 0.70, PHONE_FIT_CX = 0.4875;
   var ambThumbA = document.getElementById('ambThumbA'),
       ambThumbB = document.getElementById('ambThumbB');
   function placeBox(el, F, rw, rh, ox, oy){
@@ -1633,18 +1642,31 @@
     if (!r.width || !r.height) return;
     var phone = window.matchMedia('(max-width: 860px)').matches;
     /* ONE scale/offset pair drives the artwork AND every overlay:
-       on phone the scale is zoomed (PHONE_ZOOM centre crop) and the
+       on phone the scale is zoomed (see PHONE_FIT above) and the
        room <img> itself is pinned to that same rect — its aspect is
        the artwork's own, so object-fit:fill renders it exactly —
        which keeps the monitor video + glow, the iPad cassette
        player and the second-display hotspot glued to the painted
        objects at the bigger size. On desktop the img keeps its CSS
        object-fit:cover rendering, byte-for-byte as before. */
-    var scale = Math.max(r.width / IMG_W, r.height / IMG_H) * (phone ? PHONE_ZOOM : 1);
-    var rw = IMG_W * scale, rh = IMG_H * scale;
-    var ox = (r.width - rw) / 2, oy = (r.height - rh) / 2;
+    var coverScale = Math.max(r.width / IMG_W, r.height / IMG_H);
+    var scale = coverScale, ox, oy;
     if (phone){
-      /* PHONE HEADER CLEARANCE — the 1.35× zoom pushes the painted
+      /* fit BOTH painted speakers fully in frame: never zoom past
+         the scale at which the visible window is PHONE_FIT_W of the
+         artwork wide (and never past the old 1.35 cap either) */
+      scale = Math.min(coverScale * PHONE_ZOOM, r.width / (IMG_W * PHONE_FIT_W));
+    }
+    var rw = IMG_W * scale, rh = IMG_H * scale;
+    if (phone){
+      /* centre the window on the speaker span, not the image centre */
+      ox = r.width / 2 - PHONE_FIT_CX * rw;
+    } else {
+      ox = (r.width - rw) / 2;
+    }
+    oy = (r.height - rh) / 2;
+    if (phone){
+      /* PHONE HEADER CLEARANCE — the phone zoom pushes the painted
          monitor up into the scene header (THAWNG LING wordmark +
          THAWNG MUSIC STUDIO on the left, clock + YANGON · STUDIO
          ROOM on the right), so the whole scene drops just enough
