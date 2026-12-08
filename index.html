@@ -198,7 +198,7 @@
      player is reused for playback; a slim now-playing bar overlays
      the video in watch view. A floating virtual remote (below) drives
      it by pointer; arrow keys + Enter work too while TV mode is on. */
-  .mon-tv{position:absolute;right:calc(4.5% + 46px);bottom:5%;z-index:8;display:none;align-items:center;justify-content:center;gap:6px;height:34px;min-height:34px;padding:0 13px;border-radius:999px;border:1px solid rgba(242,230,207,.4);background:rgba(8,6,4,.72);color:var(--cream);font-family:var(--mono);font-size:11px;font-weight:800;letter-spacing:.14em;opacity:0;pointer-events:none;transition:opacity .25s ease, border-color .2s;backdrop-filter:blur(3px)}
+  .mon-tv{position:absolute;left:4.5%;bottom:5%;z-index:8;display:none;align-items:center;justify-content:center;gap:6px;height:34px;min-height:34px;padding:0 13px;border-radius:999px;border:1px solid rgba(242,230,207,.4);background:rgba(8,6,4,.72);color:var(--cream);font-family:var(--mono);font-size:11px;font-weight:800;letter-spacing:.14em;opacity:0;pointer-events:none;transition:opacity .25s ease, border-color .2s;backdrop-filter:blur(3px)}
   .mon-tv::after{content:"";position:absolute;inset:-6px}
   .mon-tv svg{width:15px;height:15px;flex:none}
   .monitor.active .mon-tv{display:inline-flex}
@@ -1168,9 +1168,8 @@
       </div>
 
       <!-- Booking — a tiny, quiet link in the room's bottom-right corner -->
-      <a class="book-sign" id="bookSign" href="https://t.me/SAMUELTHAWNG" target="_blank" rel="noopener" aria-label="Booking အတွက် ဆက်သွယ်ရန် — Telegram (@SAMUELTHAWNG) သို့">
-        <b>BOOKING</b>
-        <span>ဆက်သွယ်ရန်</span>
+      <a class="book-sign" id="bookSign" href="https://t.me/SAMUELTHAWNG" target="_blank" rel="noopener" aria-label="Booking — contact on Telegram (@SAMUELTHAWNG)">
+        <span>BOOKING</span>
       </a>
 
     </section>
