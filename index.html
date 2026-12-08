@@ -632,7 +632,7 @@
 
   /* cassette — a REAL tape in the sidebar deck: dark shell with
      corner screws, a cream paper label carrying the song title and
-     the printed TAPE x / 75 counter (moved here from the LED
+     the printed TAPE x / 85 counter (moved here from the LED
      display), and a smoked centre window with two toothed reels —
      they spin while playing and the tape pack visibly transfers
      from the left reel to the right with progress, over the dark
@@ -1180,7 +1180,7 @@
       <!-- Cassette — the FIRST element at the very top of the deck:
            nothing sits above it (no brand strip, no LED display).
            A real tape: shell + corner screws, paper label
-           with the song title and the printed TAPE x / 75 counter,
+           with the song title and the printed TAPE x / 85 counter,
            centre window with two toothed reels over the tape ribbon -->
       <div class="cassette" id="cassetteBox">
         <div class="cas-shell">
@@ -1192,7 +1192,7 @@
             <div class="cas-label-head">
               <span class="cas-side-badge" aria-hidden="true">A</span>
               <b id="cassetteTitle">TAPE ရွေးပါ — CHOOSE A SONG</b>
-              <span class="cas-count" id="dispCount">TAPE – / 75</span>
+              <span class="cas-count" id="dispCount">TAPE – / 85</span>
             </div>
             <div class="cas-window">
               <div class="cas-ribbon" aria-hidden="true"></div>
@@ -1268,7 +1268,7 @@
       <div class="pane-wrap">
         <!-- CREDITS PANE -->
         <div class="pane active" id="paneCredits">
-          <div class="pane-head"><b>Thawng Ling — Prod, Guitar &amp; Live Tapes</b><span>75 TAPES · YOUTUBE</span></div>
+          <div class="pane-head"><b>Thawng Ling — Prod, Guitar &amp; Live Tapes</b><span>85 TAPES · YOUTUBE</span></div>
           <div id="tapeList"></div>
           <div class="concept-note"><b>မှတ်ချက် —</b> ဒီ tape တွေက Thawng Ling ကိုယ်တိုင် <b>Music / Guitar</b> နဲ့ ပါဝင်ထားတဲ့ သီချင်းအစစ်တွေပါ။ Tape ကို နှိပ်ရင် YouTube official video ကို အခန်းထဲက desktop monitor ပေါ်မှာပဲ တိုက်ရိုက် ဖွင့်ပေးပါတယ် — YouTube site ဆီ ထွက်မသွားပါဘူး။ နောက်ထပ် သီချင်းတွေ ထပ်ထည့်သွားပါမယ်။</div>
         </div>
@@ -1304,7 +1304,7 @@
              built from the tapes array by the catalog builder in the
              script below; sections fold/unfold from their headers -->
         <div class="pane" id="paneSongs">
-          <div class="pane-head"><b>Song List · သီချင်းစာရင်း</b><span>74 SONGS · CATALOG</span></div>
+          <div class="pane-head"><b>Song List · သီချင်းစာရင်း</b><span>84 SONGS · CATALOG</span></div>
 
           <div class="song-search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
@@ -1313,9 +1313,9 @@
           </div>
 
           <div class="cat-tabs" role="tablist" aria-label="Song list category">
-            <button class="cat-tab active" id="catAll" type="button" role="tab" aria-selected="true">All <small>74</small></button>
-            <button class="cat-tab" id="catProducer" type="button" role="tab" aria-selected="false">Producer <small>39</small></button>
-            <button class="cat-tab" id="catGuitar" type="button" role="tab" aria-selected="false">Guitar <small>26</small></button>
+            <button class="cat-tab active" id="catAll" type="button" role="tab" aria-selected="true">All <small>84</small></button>
+            <button class="cat-tab" id="catProducer" type="button" role="tab" aria-selected="false">Producer <small>43</small></button>
+            <button class="cat-tab" id="catGuitar" type="button" role="tab" aria-selected="false">Guitar <small>32</small></button>
             <button class="cat-tab" id="catLive" type="button" role="tab" aria-selected="false">Live <small>9</small></button>
           </div>
 
@@ -1381,6 +1381,13 @@
     /* featured — Sam's top pick */
     { artist:"Ni Ni Khin Zaw", title:"မေတ္တာပို့", roman:"Myittar Poh", credit:"Music — Thawng Ling", kind:"OFFICIAL LYRIC VIDEO", color:"#2a9d8f", yt:"FErN4EropGQ", url:"https://www.youtube.com/watch?v=FErN4EropGQ" },
     /* 2026 releases */
+    /* added 2026-12-08 — newest first by upload date */
+    { artist:"Yung Hugo", title:"OOTD (New Version)", roman:"OOTD · New Version", credit:"Guitar – Thawng Ling", role:"Guitarist", composer:"Yung Hugo", origProducer:"JCZ", kind:"OFFICIAL MV", dur:"3:09", color:"#845ec2", yt:"sWTaF_E51mY", url:"https://www.youtube.com/watch?v=sWTaF_E51mY" },
+    { artist:"SoTar & May Kyi", title:"မင်းမှတ်မိမလား?", roman:"Min Hmat Mi Ma Lar", credit:"Produced by Thawng Ling · Mixing & Mastering – Thawng Ling", role:"Music Producer", composer:"So Tar", kind:"OFFICIAL MV", dur:"4:25", color:"#2c73d2", yt:"wBnxEB1reiI", url:"https://www.youtube.com/watch?v=wBnxEB1reiI" },
+    { artist:"Y Mask", title:"မနှင်းဆီ", roman:"Ma Hnin Si", credit:"Guitar – Thawng Ling", role:"Guitarist", composer:"Y Mask", origProducer:"JCZ", kind:"OFFICIAL MV", dur:"2:46", color:"#d65d7a", yt:"G-Zl_xLzfQk", url:"https://www.youtube.com/watch?v=G-Zl_xLzfQk" },
+    { artist:"Y Mask", title:"One Thing", roman:"One Thing", credit:"Guitar – Thawng Ling", role:"Guitarist", composer:"Y Mask", origProducer:"JCZ", kind:"OFFICIAL MV", dur:"3:05", color:"#2e8b74", yt:"5vET0kY3UWs", url:"https://www.youtube.com/watch?v=5vET0kY3UWs" },
+    { artist:"Y Mask", title:"ဆွေး (feat. Pone Yape)", roman:"Sway", credit:"Guitar – Thawng Ling", role:"Guitarist", origProducer:"JCZ", kind:"OFFICIAL MV", dur:"3:31", color:"#5b6abf", yt:"h24qgg3tixc", url:"https://www.youtube.com/watch?v=h24qgg3tixc" },
+    { artist:"Y Mask", title:"Gone", roman:"Gone", credit:"Guitar – Thawng Ling", role:"Guitarist", composer:"Y Mask", origProducer:"JCZ", kind:"OFFICIAL MV", dur:"3:52", color:"#4a5568", yt:"J8DzWazJbZ4", url:"https://www.youtube.com/watch?v=J8DzWazJbZ4" },
     { artist:"Wai Yan Myo Min", title:"ကမ်းမယ့်လက်", roman:"Kan Mae Lat", credit:"Band — Thawng Ling", kind:"OFFICIAL MV", dur:"4:32", color:"#d98e4a", yt:"_lSQ6EoeH3s", url:"https://www.youtube.com/watch?v=_lSQ6EoeH3s" },
     { artist:"An Nay Yar", title:"အချစ်နဲ့ကော်ဖီ", roman:"A Chit Nae Coffee", credit:"Music Producer — Thawng Ling", kind:"OFFICIAL MV", dur:"3:22", color:"#a9714b", yt:"nJYcyM23hZ4", url:"https://www.youtube.com/watch?v=nJYcyM23hZ4" },
     { artist:"Yoon Myat Thu", title:"နာကျင်ရတယ်", roman:"Nar Kyin Ya Tal", credit:"Prod by — Thawng Ling", kind:"OFFICIAL MV", dur:"3:41", color:"#b0526b", yt:"FlmIbYedp6w", url:"https://www.youtube.com/watch?v=FlmIbYedp6w" },
@@ -1402,6 +1409,9 @@
     { artist:"D-Vision", title:"ရူး", roman:"Yuu", credit:"Music Produced by Thawng Ling", composer:"D-Vision", kind:"OFFICIAL MV", dur:"4:04", color:"#c25b78", yt:"rM9Dw-icJzM", url:"https://www.youtube.com/watch?v=rM9Dw-icJzM" },
     { artist:"Shwe Htoo, Doepat, Ardan, Timmy", title:"ဝမ်းမနည်းကြေး", roman:"Wan Ma Nel Kyay", credit:"Guitarist — Thawng Ling", composer:"Doe Pat x Shwe Htoo", origProducer:"Timmy TM", kind:"OFFICIAL MV", dur:"4:52", color:"#9e5f4a", yt:"KvsFrXAX9aE", url:"https://www.youtube.com/watch?v=KvsFrXAX9aE" },
     /* 2025 releases */
+    /* added 2026-12-08 */
+    { artist:"Gae Gae", title:"အရာရာ", roman:"A Yar Yar", credit:"Music – Thawng Ling", role:"Music Producer", composer:"Kaung Chit Thu", kind:"OFFICIAL MV", dur:"3:51", color:"#b7791f", yt:"nExGsjd1qwU", url:"https://www.youtube.com/watch?v=nExGsjd1qwU" },
+    { artist:"Lil Khant", title:"အင်္လကာ", roman:"A Lin Kar", credit:"Produced by Thawng Ling", role:"Music Producer", composer:"Mahaw", kind:"OFFICIAL MV", dur:"3:49", color:"#936639", yt:"rsfn06pQxOc", url:"https://www.youtube.com/watch?v=rsfn06pQxOc" },
     { artist:"Lun Zaung", title:"သခင့်ရဲ့ဥယျာဉ်ထဲ", roman:"Tha Khin Yae U Yin Htae", credit:"Music · Guitar — Thawng Ling", kind:"OFFICIAL MV", dur:"4:26", color:"#4a9e6b", yt:"48q2zeI2UXE", url:"https://www.youtube.com/watch?v=48q2zeI2UXE" },
     { artist:"Lain Maw Thee", title:"I'm Queen (Original Soundtrack)", roman:"I'm Queen · OST", credit:"Produced By — Thawng Ling", kind:"OFFICIAL MV", dur:"3:53", color:"#c9a227", yt:"lcfg4sAIsFI", url:"https://www.youtube.com/watch?v=lcfg4sAIsFI" },
     { artist:"Yair Yint Aung, Adjustor, Yung Hugo, D-Vision", title:"တကယ်လို့များ", roman:"Ta Kal Lo Myar", credit:"Guitar by Thawng Ling", kind:"OFFICIAL MV", dur:"4:03", color:"#3f7fbf", yt:"nrpx6HJNLOU", url:"https://www.youtube.com/watch?v=nrpx6HJNLOU" },
@@ -1449,6 +1459,9 @@
     { artist:"Yair Yint Aung", title:"နန်းကျ", roman:"Nan Kya", credit:"Produced by Thawng Ling", composer:"Derek Millar", kind:"OFFICIAL MV", dur:"3:01", color:"#7a6b4a", yt:"jGBOsnAHyHk", url:"https://www.youtube.com/watch?v=jGBOsnAHyHk" },
     { artist:"Adjustor", title:"မနုဿဗေဒ", roman:"Manussa Beda", credit:"Music Produced by Thawng Ling", kind:"OFFICIAL MV", dur:"3:26", color:"#54687f", yt:"Q_7586VxpLg", url:"https://www.youtube.com/watch?v=Q_7586VxpLg" },
     /* 2022 releases */
+    /* added 2026-12-08 */
+    { artist:"NJ", title:"အမှောင်ဆုံးနေ့", roman:"A Hmaung Sone Nay", credit:"Music – Thawng Ling", role:"Music Producer", kind:"OFFICIAL MV", dur:"3:42", color:"#3a3f4a", yt:"qdEBLeTZl_Y", url:"https://www.youtube.com/watch?v=qdEBLeTZl_Y" },
+    { artist:"Y Mask", title:"Chi", roman:"Chi", credit:"Guitar – Thawng Ling", role:"Guitarist", origProducer:"JCZ", kind:"OFFICIAL MV", dur:"2:59", color:"#c05621", yt:"ucSaz9RvWTI", url:"https://www.youtube.com/watch?v=ucSaz9RvWTI" },
     { artist:"DOUBLEJ", title:"အိမ်ပြန်ချိန်", roman:"Eain Pyan Chain", credit:"Guitar — Thawng Ling", kind:"OFFICIAL LYRICS VIDEO", dur:"2:23", color:"#e9c46a", yt:"bvWe5_EvteM", url:"https://www.youtube.com/watch?v=bvWe5_EvteM" },
     { artist:"Grace", title:"Don't You Know (Acoustic)", roman:"Don't You Know · Acoustic", credit:"Guitar — Thawng Ling", kind:"OFFICIAL ACOUSTIC", dur:"3:34", color:"#d48ca6", yt:"XNXud40sdDE", url:"https://www.youtube.com/watch?v=XNXud40sdDE" },
     { artist:"Shwe Htoo", title:"အသည်းကွဲတယ်", roman:"A Thae Khwal Tal", credit:"Band — Thawng Ling", composer:"Shwe Htoo", kind:"OFFICIAL MV", dur:"4:41", color:"#b5894a", yt:"64C4Vyx-bjw", url:"https://www.youtube.com/watch?v=64C4Vyx-bjw" },
@@ -1465,7 +1478,7 @@
   ];
   /* idx = -1 means NO tape is selected — and that is exactly how
      the page opens: the normal neutral idle state (plain painted
-     monitor, "choose a song" cassette label, "TAPE – / 75"
+     monitor, "choose a song" cassette label, "TAPE – / 85"
      counter, nothing highlighted, nothing loaded). There is no
      auto default tape; the visitor selects one first, then plays. */
   var idx = -1, playing = false, wantPlay = false, shuffle = false;
@@ -1487,7 +1500,7 @@
   function yangonDoy(p){ return Math.round((Date.UTC(p.y, p.m - 1, p.d) - Date.UTC(p.y, 0, 0)) / 86400000); }
   var MONTHS = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
   function yangonDateLabel(p){ return p.d + ' ' + MONTHS[p.m - 1] + ' ' + p.y; }
-  /* Song of the Day — deterministic: Yangon day-of-year mod 75 over
+  /* Song of the Day — deterministic: Yangon day-of-year mod 85 over
      the tape order, so every visitor gets the same song all day and
      the pick rotates through the whole shelf */
   var sotdIdx = tapes.length ? (yangonDoy(yangonParts()) % tapes.length) : -1;
@@ -1669,7 +1682,7 @@
       casArtist.textContent = t.artist;
     } else {
       /* neutral idle state — no tape selected yet: prompts everywhere,
-         counter shows "– / 75", no glow, no thumbnail, nothing loaded */
+         counter shows "– / 85", no glow, no thumbnail, nothing loaded */
       dispCount.textContent = 'TAPE – / ' + tapes.length;
       cassetteTitle.textContent = 'TAPE ရွေးပါ — CHOOSE A SONG';
       roomTrack.textContent = 'TAPE ရွေးပါ — CHOOSE A SONG';
@@ -2551,22 +2564,25 @@
      one (composer field in the data) — the row is omitted otherwise,
      never guessed. Years come from the Songs catalogue grouping;
      tapes without a known year simply omit the row. */
-  var YEARS = { 1:'2026', 2:'2026', 3:'2026', 4:'~2026', 5:'~2026', 6:'2026',
-                7:'~2026', 8:'2026', 9:'2026', 10:'2026', 11:'2026', 12:'2026',
-                13:'2026', 14:'2026', 15:'2026', 16:'2026', 17:'2026', 18:'2026',
-                19:'2026', 20:'2026',
-                21:'~2025', 22:'~2025', 23:'~2025', 24:'2025', 25:'2025', 26:'2025',
-                27:'2025', 28:'2025', 29:'2025', 30:'2025', 31:'2025', 32:'2025',
-                33:'2025',
-                34:'~2024', 35:'~2024', 36:'~2024', 37:'~2024', 38:'~2024', 39:'2024',
-                40:'2024', 41:'2024', 42:'2024', 43:'2024', 44:'2024', 45:'2024',
-                46:'2024', 47:'2024', 48:'2024', 49:'2024', 50:'2024', 51:'2024',
-                52:'2024', 53:'2024', 54:'2024',
-                55:'~2023', 56:'2023', 57:'2023', 58:'2023', 59:'2023', 60:'2023',
-                61:'2023', 62:'2023', 63:'2023', 64:'2023',
-                65:'~2022', 66:'~2022', 67:'2022', 68:'2022',
-                69:'2020', 70:'2020',
-                71:'2019' };
+  var YEARS = { 1:'2026', 2:'2026', 3:'2026', 4:'2026', 5:'2026', 6:'2026',
+                7:'2026', 8:'2026', 9:'2026', 10:'~2026', 11:'~2026', 12:'2026',
+                13:'~2026', 14:'2026', 15:'2026', 16:'2026', 17:'2026', 18:'2026',
+                19:'2026', 20:'2026', 21:'2026', 22:'2026', 23:'2026', 24:'2026',
+                25:'2026', 26:'2026',
+                27:'2025', 28:'2025',
+                29:'~2025', 30:'~2025', 31:'~2025', 32:'2025', 33:'2025', 34:'2025',
+                35:'2025', 36:'2025', 37:'2025', 38:'2025', 39:'2025', 40:'2025',
+                41:'2025',
+                42:'~2024', 43:'~2024', 44:'~2024', 45:'~2024', 46:'~2024', 47:'2024',
+                48:'2024', 49:'2024', 50:'2024', 51:'2024', 52:'2024', 53:'2024',
+                54:'2024', 55:'2024', 56:'2024', 57:'2024', 58:'2024', 59:'2024',
+                60:'2024', 61:'2024', 62:'2024',
+                63:'~2023', 64:'2023', 65:'2023', 66:'2023', 67:'2023', 68:'2023',
+                69:'2023', 70:'2023', 71:'2023', 72:'2023',
+                73:'2022', 74:'2022',
+                75:'~2022', 76:'~2022', 77:'2022', 78:'2022',
+                79:'2020', 80:'2020',
+                81:'2019' };
   function roleOf(t){
     if (t.role) return t.role;
     var hasG = /guitar/i.test(t.credit);
@@ -2659,26 +2675,32 @@
 
   /* ---- Songs catalog ----
      A tidy, data-driven catalogue over the SAME tapes. Membership is
-     exactly the Producer / Guitar / Live lists (39 + 26 + 9
-     listings = the site's "74 SONGS"; tape 21 — သခင့်ရဲ့ဥယျာဉ်ထဲ — sits
-     in both Producer and Guitar, and tape 72 — အိပ်မက် (Eain Mat), a
+     exactly the Producer / Guitar / Live lists (43 + 32 + 9
+     listings = the site's "84 SONGS"; tape 29 — သခင့်ရဲ့ဥယျာဉ်ထဲ — sits
+     in both Producer and Guitar, and tape 82 — အိပ်မက် (Eain Mat), a
      featured tape Sam co-produced with JCZ — joined the Producer list
      on 2026-12-05 and reads as dual via its guitarist role. Tape 0 —
      မေတ္တာပို့ (Myittar Poh), Sam's featured top pick — joined the
      Producer list in the 2026-12-05 reorder so it heads Latest
-     Updates, so the catalog holds 73 unique songs; the other featured
-     tapes 73 (Yesterday) and 74 (သီချင်းလေးကြားရင်) live on the Credits
+     Updates, so the catalog holds 83 unique songs; the other featured
+     tapes 83 (Yesterday) and 84 (သီချင်းလေးကြားရင်) live on the Credits
      shelf, not in this list). The Live list is Sam's live-session
-     collection, added 2026-12-05.
+     collection, added 2026-12-05. Ten songs were added 2026-12-08
+     (4 Producer, 6 Guitar), inserted at their year positions.
      Views:
      the catalog itself (Latest Updates on top, an Artists index,
      then year groups across both categories), a live search across
      everything, and per-artist pages. Every section header folds /
      unfolds its body; every row plays through selectTape() exactly
      like the old static rows did, and the playing row stays lit. */
-  var CAT_PRODUCER = [0,1,2,3,6,8,9,10,13,14,19,21,22,24,26,27,28,29,30,31,34,39,40,41,42,43,45,46,47,56,57,58,59,60,61,63,64,67,72];
-  var CAT_GUITAR = [4,5,7,11,12,15,16,17,18,20,21,23,25,35,36,37,38,44,48,55,62,65,66,69,70,71];
-  var CAT_LIVE = [32,33,49,50,51,52,53,54,68];
+  var CAT_PRODUCER = [0,2,7,8,9,12,14,15,16,19,20,25,27,28,29,30,32,34,35,36,37,38,39,42,47,48,49,50,51,53,54,55,64,65,66,67,68,69,71,72,73,77,82];
+  var CAT_GUITAR = [1,3,4,5,6,10,11,13,17,18,21,22,23,24,26,29,31,33,43,44,45,46,52,56,63,70,74,75,76,79,80,81];
+  var CAT_LIVE = [40,41,57,58,59,60,61,62,78];
+  /* Latest Updates lead — the ten 2026-12-08 additions in
+     upload-date order, newest first (OOTD 6 Dec 2026 down to
+     Chi, Apr 2022); buildCatalog puts these ahead of the
+     previous Latest list */
+  var LATEST_NEW = [1,2,3,4,5,6,27,28,73,74];
   var CAT_ALL = [];
   (function(){
     var seen = {};
@@ -2688,7 +2710,7 @@
     if (CAT_LIVE.indexOf(i) >= 0) return 'live';
     var p = CAT_PRODUCER.indexOf(i) >= 0, g = CAT_GUITAR.indexOf(i) >= 0;
     /* a producer-list tape whose credited role also includes guitar
-       (tape 72 — Eain Mat, co-produced with JCZ) reads as dual too */
+       (tape 82 — Eain Mat, co-produced with JCZ) reads as dual too */
     if (p && !g && /guitar/i.test(roleOf(tapes[i]))) g = true;
     return p && g ? 'dual' : (p ? 'producer' : 'guitar');
   }
@@ -2779,12 +2801,13 @@
 
   function buildCatalog(){
     catalogView.innerHTML = '';
-    /* Latest Updates — tape 0 (မေတ္တာပို့ / Myittar Poh, Sam's featured
-       pick) heads the list, then the newest releases first (release
-       year, newest first; shelf order breaks ties) */
-    var latest = CAT_ALL.filter(function(i){ return i !== 0; })
-      .sort(function(a, b){ return yearNum(b) - yearNum(a) || a - b; });
-    latest.unshift(0);
+    /* Latest Updates — the ten 2026-12-08 additions lead in
+       upload-date order (LATEST_NEW), then tape 0 (မေတ္တာပို့ /
+       Myittar Poh, Sam's featured pick) and the previous list in
+       its existing order (release year, newest first; shelf order
+       breaks ties) */
+    var latest = LATEST_NEW.concat([0], CAT_ALL.filter(function(i){ return i !== 0 && LATEST_NEW.indexOf(i) < 0; })
+      .sort(function(a, b){ return yearNum(b) - yearNum(a) || a - b; }));
     latest = latest.filter(inFilter).slice(0, 12);
     if (latest.length){
       var secL = makeSection('latest', 'LATEST UPDATES', 'နောက်ဆုံးထည့်ထားတာတွေ', latest.length);
@@ -3480,7 +3503,7 @@
      page simply renders its normal idle state (idx stays -1):
      the monitor shows the plain painted scene, the cassette label
      stays neutral with the "choose a song" prompt, the counter
-     reads "TAPE – / 75" and no catalog row is highlighted. The
+     reads "TAPE – / 85" and no catalog row is highlighted. The
      visitor picks a tape first; only then does anything load or
      play (Sam's ruling — no auto default). */
   render();
